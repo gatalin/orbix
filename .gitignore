@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+
+# Editor / tooling
+.claude/
+
+# Source & working assets (not part of the published docs)
+references/
+traspaso/
+gestures/
+*.config.json
+docs-tone-guide.md
+Figma.svg
+Storybook.svg
+ORBIX.svg

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbix · Design System · Tenpo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Blatant';src:url('typo/Blatant/OTF/Blatant.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Blatant';src:url('typo/Blatant/OTF/Blatant-Bold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:'Open Sans';src:url('typo/Open_Sans/static/OpenSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Open Sans';src:url('typo/Open_Sans/static/OpenSans-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:'Open Sans';src:url('typo/Open_Sans/static/OpenSans-Light.ttf') format('truetype');font-weight:300;font-style:normal;font-display:swap;}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#020202; --card:#111113; --line:rgba(255,255,255,0.07);
+  --text-1:#f0eff3; --text-2:#9d97aa; --text-3:#4a4556;
+  --green:#03ff94; --green-soft:rgba(3,255,148,0.08); --green-line:rgba(3,255,148,0.22);
+  --accent:#a78bfa; --accent-soft:rgba(167,139,250,0.10); --accent-line:rgba(167,139,250,0.28);
+  --radius:14px;
+  --font:'Open Sans',system-ui,sans-serif; --mono:'DM Mono',monospace; --display:'Blatant','Open Sans',system-ui,sans-serif;
+}
+html,body{min-height:100%;}
+body{font-family:var(--font);background:var(--bg);color:var(--text-1);line-height:1.6;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:48px 24px;}
+.wrap{width:100%;max-width:760px;}
+.hero{position:relative;margin-bottom:44px;}
+.hero::before{content:'';position:absolute;top:-40px;left:-40px;width:420px;height:300px;background:radial-gradient(ellipse at 30% 30%,rgba(3,255,148,0.07) 0%,transparent 65%);pointer-events:none;}
+.wordmark{margin-bottom:18px;position:relative;}
+.tagline{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);margin-bottom:18px;}
+.desc{font-size:15px;color:var(--text-2);font-weight:300;line-height:1.7;max-width:520px;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;text-decoration:none;display:block;transition:border-color .15s,transform .1s;position:relative;overflow:hidden;}
+.card:hover{border-color:rgba(255,255,255,0.14);transform:translateY(-2px);}
+.card-cat{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);margin-bottom:10px;}
+.card-title{font-family:var(--display);font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--text-1);margin-bottom:8px;}
+.card-desc{font-size:13px;color:var(--text-2);font-weight:300;line-height:1.6;margin-bottom:16px;}
+.card-badge{display:inline-flex;align-items:center;font-family:var(--mono);font-size:9px;padding:3px 9px;border-radius:20px;}
+.card-badge.system{background:var(--accent-soft);border:1px solid var(--accent-line);color:var(--accent);}
+.card-badge.component{background:var(--green-soft);border:1px solid var(--green-line);color:var(--green);}
+.card-arrow{position:absolute;top:24px;right:24px;opacity:.3;transition:opacity .15s,transform .15s;}
+.card:hover .card-arrow{opacity:.7;transform:translate(2px,-2px);}
+.footer{margin-top:40px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--text-3);}
+@media(max-width:600px){.grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="wordmark">
+        <svg width="220" height="42" viewBox="0 0 208 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M197.892 0.624878H207.128L191.225 20L207.128 39.3752H197.892L186.572 25.6251L175.253 39.3752H166.086L181.989 20L166.086 0.624878H175.253L186.572 14.375L197.892 0.624878Z" fill="white"/>
+          <path d="M162.34 39.3752H154.562V0.624878H162.34V39.3752Z" fill="white"/>
+          <path d="M142.727 17.986C148.074 19.4443 149.74 23.1943 149.74 28.7499C149.74 36.111 144.671 39.3749 136.477 39.3749H99.9951V0.624878H133.213C145.157 0.624878 146.824 5.9721 146.824 10.486C146.824 13.8888 145.782 16.4582 142.727 17.986ZM133.213 7.15266H107.773V15.3471H133.977C138.213 15.3471 139.602 13.8193 139.602 11.3193C139.602 8.88877 138.629 7.15266 133.213 7.15266ZM136.477 32.8471C140.435 32.8471 141.615 30.7638 141.615 27.5693C141.615 24.4443 140.713 21.8749 133.977 21.8749H107.773V32.8471H136.477Z" fill="#03ff94"/>
+          <path d="M94.6813 13.4027C94.6813 18.2638 92.5979 24.9304 85.5841 26.6665L94.6813 39.3749H85.6535L76.8341 27.0832H56.6026V39.3749H48.8248V0.624878H81.0702C91.9035 0.624878 94.6813 8.95821 94.6813 13.4027ZM81.8341 20.5554C86.1396 20.5554 87.5285 16.8054 87.5285 14.3054C87.5285 11.8054 86.4868 7.15266 81.0702 7.15266H56.6026V20.5554H81.8341Z" fill="white"/>
+          <path d="M22.2917 0C35.8333 0 44.5833 8.95833 44.5833 20C44.5833 31.0417 35.8333 40 22.2917 40C8.75 40 0 31.0417 0 20C0 8.95833 8.75 0 22.2917 0ZM22.2917 33.1944C32.3611 33.1944 36.5972 28.2639 36.5972 20C36.5972 11.8056 32.3611 6.875 22.2917 6.875C12.2222 6.875 7.98611 11.8056 7.98611 20C7.98611 28.2639 12.2222 33.1944 22.2917 33.1944Z" fill="white"/>
+        </svg>
+      </div>
+      <div class="tagline">Design System · Tenpo</div>
+      <p class="desc">Documentación de patrones, componentes, tokens, restricciones y comportamientos del sistema de diseño Orbix.</p>
+    </div>
+
+    <div class="grid">
+      <a class="card" href="orbix-docs.html">
+        <svg class="card-arrow" width="16" height="16" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="rgba(255,255,255,0.4)" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <div class="card-cat">Documentación completa</div>
+        <div class="card-title">Design System</div>
+        <div class="card-desc">Foundations, tokens, estados de interacción y el componente Overlay con navegación lateral.</div>
+        <span class="card-badge system">Sistema</span>
+      </a>
+      <a class="card" href="orbix-docs-container.html">
+        <svg class="card-arrow" width="16" height="16" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="rgba(255,255,255,0.4)" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <div class="card-cat">Componente · Layout</div>
+        <div class="card-title">Interactive</div>
+        <div class="card-desc">Contenedor interactivo: anatomía, propiedades, tokens, estados y accesibilidad.</div>
+        <span class="card-badge component">Componente</span>
+      </a>
+    </div>
+
+    <div class="footer">Orbix · 2026</div>
+  </div>
+</body>
+</html>
