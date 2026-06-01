@@ -685,9 +685,9 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 
   <!-- Architecture -->
   <div class="grid3" style="margin-bottom:12px">
-    <div class="info-card"><div class="info-card-label">Colección 01</div><div class="info-card-body"><strong>Primitive Colors</strong> — Valores crudos. Escala 50–900. Fuente de verdad interna, no se usan en componentes.</div></div>
-    <div class="info-card"><div class="info-card-label">Colección 02</div><div class="info-card-body"><strong>Brand Colors</strong> — Escala del color primario de cada marca. Referenciado por Interface Colors.</div></div>
-    <div class="info-card"><div class="info-card-label">Colección 03</div><div class="info-card-body"><strong>Interface Colors</strong> — Los únicos tokens que diseñadores y developers usan en producción. Semánticos por categoría.</div></div>
+    <div class="info-card"><div class="info-card-label">Colección 01</div><div class="info-card-body"><strong>Primitive Colors</strong>: Valores crudos. Escala 50–900. Fuente de verdad interna, no se usan en componentes.</div></div>
+    <div class="info-card"><div class="info-card-label">Colección 02</div><div class="info-card-body"><strong>Brand Colors</strong>: Escala del color primario de cada marca. Referenciado por Interface Colors.</div></div>
+    <div class="info-card"><div class="info-card-label">Colección 03</div><div class="info-card-body"><strong>Interface Colors</strong>: Los únicos tokens que diseñadores y developers usan en producción. Semánticos por categoría.</div></div>
   </div>
   <div class="flow">
     <div class="flow-item">Primitive Colors</div><div class="flow-arr">→</div>
@@ -704,11 +704,11 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <h2 class="subsec-title">Cómo leer los valores APCA</h2>
   <p class="subsec-desc">Todo el análisis de contraste usa APCA. El valor Lc varía según tamaño y peso del texto.</p>
   <div class="legend">
-    <div class="leg-item"><div class="leg-dot" style="background:var(--aaa-fg)"></div><span><strong style="color:var(--aaa-fg)">AAA (Lc ≥ 90)</strong> — Cualquier tamaño y peso</span></div>
-    <div class="leg-item"><div class="leg-dot" style="background:var(--aa-fg)"></div><span><strong style="color:var(--aa-fg)">AA body (Lc ≥ 75)</strong> — ≥16px normal · ≥12px bold</span></div>
-    <div class="leg-item"><div class="leg-dot" style="background:var(--aal-fg)"></div><span><strong style="color:var(--aal-fg)">AA large (Lc ≥ 60)</strong> — ≥24px normal · ≥16px bold</span></div>
-    <div class="leg-item"><div class="leg-dot" style="background:var(--dec-fg)"></div><span><strong style="color:var(--dec-fg)">Decorativo (Lc ≥ 45)</strong> — Íconos · elementos gráficos</span></div>
-    <div class="leg-item"><div class="leg-dot" style="background:var(--fail-fg)"></div><span><strong style="color:var(--fail-fg)">FAIL (&lt; 45)</strong> — No usar para texto</span></div>
+    <div class="leg-item"><div class="leg-dot" style="background:var(--aaa-fg)"></div><span><strong style="color:var(--aaa-fg)">AAA (Lc ≥ 90)</strong>: Cualquier tamaño y peso</span></div>
+    <div class="leg-item"><div class="leg-dot" style="background:var(--aa-fg)"></div><span><strong style="color:var(--aa-fg)">AA body (Lc ≥ 75)</strong>: ≥16px normal · ≥12px bold</span></div>
+    <div class="leg-item"><div class="leg-dot" style="background:var(--aal-fg)"></div><span><strong style="color:var(--aal-fg)">AA large (Lc ≥ 60)</strong>: ≥24px normal · ≥16px bold</span></div>
+    <div class="leg-item"><div class="leg-dot" style="background:var(--dec-fg)"></div><span><strong style="color:var(--dec-fg)">Decorativo (Lc ≥ 45)</strong>: Íconos · elementos gráficos</span></div>
+    <div class="leg-item"><div class="leg-dot" style="background:var(--fail-fg)"></div><span><strong style="color:var(--fail-fg)">FAIL (&lt; 45)</strong>: No usar para texto</span></div>
   </div>
   <div class="callout accent"><div class="ci">→</div><div>Valores negativos (−Lc) = texto claro sobre fondo oscuro. Lo que importa es el valor absoluto. Todos los cálculos usan el <strong>modo UI</strong>.</div></div>
 
@@ -792,7 +792,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="tt-row cols-4">
       <div class="tt-swatch-name"><div class="swatch" style="background:#b8b8b8"></div><div><div class="token-name">content-base-soft</div><div class="token-hex">#b8b8b8</div></div></div>
       <div class="token-prim">gray/300</div>
-      <div class="token-use">Placeholders. <strong>No usar para texto que el usuario necesite leer</strong> — no pasa AA body en ningún layer. <span class="use-tag">placeholders</span></div>
+      <div class="token-use">Placeholders. <strong>No usar para texto que el usuario necesite leer</strong>: no pasa AA body en ningún layer. <span class="use-tag">placeholders</span></div>
       <div class="tt-apca"><div class="apca-row"><span>L1</span><span class="badge aal">AA large</span><span class="lv">63.5</span></div><div class="apca-row"><span>L2</span><span class="badge aal">AA large</span><span class="lv">60.2</span></div><div class="apca-row"><span>L3</span><span class="badge dec">Decorativo</span><span class="lv">53.9</span></div><div class="apca-row"><span>L4</span><span class="badge dec">Decorativo</span><span class="lv">45.4</span></div></div>
     </div>
   </div>
@@ -839,7 +839,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div class="tt-apca"><div class="apca-row"><span>L1</span><span class="badge fail">FAIL</span><span class="lv">8.2</span></div><div class="apca-row"><span>L2</span><span class="badge fail">FAIL</span><span class="lv">0</span></div><div class="apca-row"><span>L3</span><span class="badge fail">FAIL</span><span class="lv">0</span></div><div class="apca-row"><span>L4</span><span class="badge fail">FAIL</span><span class="lv">7.4</span></div></div>
     </div>
   </div>
-  <div class="callout warn"><div class="ci">⚠</div><div><strong>Border soft y medium fallan en APCA.</strong> Intencional para separadores sutiles. No usar para bordes que comuniquen estado o información crítica — usar border-strong en esos casos.</div></div>
+  <div class="callout warn"><div class="ci">⚠</div><div><strong>Border soft y medium fallan en APCA.</strong> Intencional para separadores sutiles. No usar para bordes que comuniquen estado o información crítica. Usar border-strong en esos casos.</div></div>
 
   <hr class="sec-divider">
 
@@ -921,7 +921,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="tt-row cols-4">
       <div class="tt-swatch-name"><div class="swatch" style="background:#03ff94"></div><div><div class="token-name">complementary-green</div><div class="token-hex">#03ff94</div></div></div>
       <div class="token-prim">green/400</div>
-      <div class="token-use">Comparte valor con Brand/base/default en Tenpo — evitar usar juntos.</div>
+      <div class="token-use">Comparte valor con Brand/base/default en Tenpo, evitar usar juntos.</div>
       <div class="tt-apca"><div class="apca-row"><span>L1</span><span class="badge aa">AA body</span><span class="lv">87.5</span></div><div class="apca-row"><span>L2</span><span class="badge aa">AA body</span><span class="lv">84.2</span></div><div class="apca-row"><span>L3</span><span class="badge aa">AA body</span><span class="lv">78.0</span></div><div class="apca-row"><span>L4</span><span class="badge aal">AA large</span><span class="lv">69.4</span></div></div>
     </div>
     <div class="tt-row cols-4">
@@ -933,13 +933,13 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="tt-row cols-4">
       <div class="tt-swatch-name"><div class="swatch" style="background:#ff61da"></div><div><div class="token-name">complementary-pink</div><div class="token-hex">#ff61da</div></div></div>
       <div class="token-prim">pink/400</div>
-      <div class="token-use">Solo decorativo — no usar para texto en ningún layer.</div>
+      <div class="token-use">Solo decorativo, no usar para texto en ningún layer.</div>
       <div class="tt-apca"><div class="apca-row"><span>L1</span><span class="badge dec">Decorativo</span><span class="lv">50.9</span></div><div class="apca-row"><span>L2</span><span class="badge dec">Decorativo</span><span class="lv">47.6</span></div><div class="apca-row"><span>L3</span><span class="badge fail">FAIL</span><span class="lv">41.4</span></div><div class="apca-row"><span>L4</span><span class="badge fail">FAIL</span><span class="lv">32.8</span></div></div>
     </div>
     <div class="tt-row cols-4">
       <div class="tt-swatch-name"><div class="swatch" style="background:#ad8aff"></div><div><div class="token-name">complementary-purple</div><div class="token-hex">#ad8aff</div></div></div>
       <div class="token-prim">purple/400</div>
-      <div class="token-use">Solo decorativo — no usar para texto en ningún layer.</div>
+      <div class="token-use">Solo decorativo, no usar para texto en ningún layer.</div>
       <div class="tt-apca"><div class="apca-row"><span>L1</span><span class="badge dec">Decorativo</span><span class="lv">49.5</span></div><div class="apca-row"><span>L2</span><span class="badge dec">Decorativo</span><span class="lv">46.3</span></div><div class="apca-row"><span>L3</span><span class="badge fail">FAIL</span><span class="lv">40.0</span></div><div class="apca-row"><span>L4</span><span class="badge fail">FAIL</span><span class="lv">31.5</span></div></div>
     </div>
   </div>
@@ -955,7 +955,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="tt-row cols-3">
       <div class="tt-swatch-name"><div class="swatch" style="background:rgba(18,18,18,0.6)"></div><div><div class="token-name">opacity-900-soft / medium / strong</div></div></div>
       <div class="token-prim">20% / 40% / 60%</div>
-      <div class="token-use">Overlays de modal y backdrop — cubren toda la pantalla. <span class="use-tag">backdrop de modal</span><span class="use-tag">overlay de drawer</span></div>
+      <div class="token-use">Overlays de modal y backdrop, cubren toda la pantalla. <span class="use-tag">backdrop de modal</span><span class="use-tag">overlay de drawer</span></div>
     </div>
     <div class="tt-row cols-3">
       <div class="tt-swatch-name"><div class="swatch" style="background:rgba(42,42,42,0.6)"></div><div><div class="token-name">opacity-800-soft / medium / strong</div></div></div>
@@ -1019,7 +1019,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="padding:8px 8px;display:flex;align-items:center;gap:6px"><div style="width:16px;height:16px;border-radius:3px;background:#00332b;flex-shrink:0"></div><span style="font-family:var(--mono);font-size:10px;color:var(--text-3)">#00332b</span></div>
     </div>
   </div>
-  <div class="callout accent"><div class="ci">→</div><div>★ <strong>primary/400</strong> es el color de marca por defecto — se mapea a <code>brand-base-default</code> en Interface Colors. Los tokens de Interface Colors no cambian entre marcas; solo cambia el valor al que apuntan.</div></div>
+  <div class="callout accent"><div class="ci">→</div><div>★ <strong>primary/400</strong> es el color de marca por defecto, se mapea a <code>brand-base-default</code> en Interface Colors. Los tokens de Interface Colors no cambian entre marcas; solo cambia el valor al que apuntan.</div></div>
 
   <hr class="sec-divider">
 
@@ -1069,7 +1069,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- MODES -->
   <div class="subsec-eyebrow">Modos</div>
   <h2 class="subsec-title">UI y UX: modos de fidelidad</h2>
-  <p class="subsec-desc">Interface Colors tiene dos modos. No son dark/light — son herramientas de trabajo para el proceso de diseño en Figma.</p>
+  <p class="subsec-desc">Interface Colors tiene dos modos. No son dark/light, son herramientas de trabajo para el proceso de diseño en Figma.</p>
   <div class="grid2" style="margin-bottom:10px">
     <div class="info-card"><div class="info-card-label">Modo UI</div><div class="info-card-body">Alta fidelidad. Los colores reflejan el aspecto real de la app en producción. <strong>Todo el análisis APCA usa los valores de este modo.</strong></div></div>
     <div class="info-card"><div class="info-card-label">Modo UX</div><div class="info-card-body">Baja fidelidad. Los colores se simplifican para wireframes y flujos conceptuales donde el color no es prioritario.</div></div>
@@ -1090,7 +1090,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 <section class="doc-section" id="typography">
   <div class="sec-eyebrow">Foundation 02</div>
   <h1 class="sec-title">Typography</h1>
-  <p class="sec-desc">Open Sans como fuente principal del sistema. Dos pesos de uso (<strong style="color:var(--text-1)">Regular 400</strong> y <strong style="color:var(--text-1)">Bold 700</strong>). Semibold 600 solo a nivel primitivo — no se usa en estilos de texto.</p>
+  <p class="sec-desc">Open Sans como fuente principal del sistema. Dos pesos de uso (<strong style="color:var(--text-1)">Regular 400</strong> y <strong style="color:var(--text-1)">Bold 700</strong>). Semibold 600 solo a nivel primitivo, no se usa en estilos de texto.</p>
 
   <div class="grid2" style="margin-bottom:12px">
     <div class="info-card"><div class="info-card-label">Token de fuente</div><div class="info-card-body"><code>font-family/content</code> → Open Sans. Usada para todo el contenido de la interfaz: display, headings, body, links.</div></div>
@@ -1190,7 +1190,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 
   <!-- BODY -->
   <h2 class="subsec-title">Body</h2>
-  <p class="subsec-desc">Texto de cuerpo. Dos variantes por tamaño: <strong style="color:var(--text-1)">regular</strong> (400) y <strong style="color:var(--text-1)">bold</strong> (700). La categoría "Label" fue eliminada — reemplazada por <code>body/bold/*</code>.</p>
+  <p class="subsec-desc">Texto de cuerpo. Dos variantes por tamaño: <strong style="color:var(--text-1)">regular</strong> (400) y <strong style="color:var(--text-1)">bold</strong> (700). La categoría "Label" fue eliminada, reemplazada por <code>body/bold/*</code>.</p>
   <div class="card" style="padding:0;overflow:hidden">
     <table class="scale-table" style="margin-bottom:0">
       <thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Muestra</th></tr></thead>
@@ -1245,8 +1245,8 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- ACCESSIBILITY -->
   <h2 class="subsec-title">Accesibilidad tipográfica</h2>
   <div class="grid2">
-    <div class="info-card"><div class="info-card-label">WCAG 2.1 AA</div><div class="info-card-body">El sistema cumple WCAG 2.1 AA. El umbral de texto grande es <strong>14px Bold</strong> o 18px Regular — equivalente a AA large en APCA.</div></div>
-    <div class="info-card"><div class="info-card-label">Pesos</div><div class="info-card-body">Solo <strong>Regular (400)</strong> y <strong>Bold (700)</strong> en producción. Semibold (600) es solo un primitivo — nunca se mapea a un estilo de texto del sistema.</div></div>
+    <div class="info-card"><div class="info-card-label">WCAG 2.1 AA</div><div class="info-card-body">El sistema cumple WCAG 2.1 AA. El umbral de texto grande es <strong>14px Bold</strong> o 18px Regular, equivalente a AA large en APCA.</div></div>
+    <div class="info-card"><div class="info-card-label">Pesos</div><div class="info-card-body">Solo <strong>Regular (400)</strong> y <strong>Bold (700)</strong> en producción. Semibold (600) es solo un primitivo, nunca se mapea a un estilo de texto del sistema.</div></div>
   </div>
 
   <div style="background:var(--card-inner);border-radius:var(--radius-sm);overflow:hidden;margin-top:12px">
@@ -1281,13 +1281,13 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- Principle -->
   <div class="card">
     <div class="card-title">Cómo funciona el sistema</div>
-    <p class="card-desc">Los estados usan una capa semitransparente (<em>state layer</em>) encima del componente. Esta capa no reemplaza el color del fondo — lo modifica con opacidad fija. Así el sistema funciona sobre cualquier color de fondo sin necesitar nuevos tokens para cada variación.</p>
+    <p class="card-desc">Los estados usan una capa semitransparente (<em>state layer</em>) encima del componente. Esta capa no reemplaza el color del fondo, lo modifica con opacidad fija. Así el sistema funciona sobre cualquier color de fondo sin necesitar nuevos tokens para cada variación.</p>
     <div class="callout info" style="margin-bottom:0"><div class="ci">→</div><div>Con los tokens <code>Opacity/white</code> y <code>Opacity/900</code> que ya existen se cubren todos los estados sin tokens adicionales.</div></div>
   </div>
 
   <!-- Reference table -->
   <div class="card">
-    <div class="card-title">Referencia — opacidades por estado</div>
+    <div class="card-title">Referencia · opacidades por estado</div>
     <table class="ref-table" style="border-radius:var(--radius-sm);overflow:hidden">
       <thead><tr><th>Estado</th><th>M3 (referente)</th><th>Nuestro sistema</th><th>Token</th><th>Aplica sobre</th></tr></thead>
       <tbody>
@@ -1334,7 +1334,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- PRESSED -->
   <div class="subsec-eyebrow">Estado</div>
   <h2 class="subsec-title">Pressed</h2>
-  <p class="subsec-desc">Mayor opacidad que hover — simula la sensación física de presionar.</p>
+  <p class="subsec-desc">Mayor opacidad que hover, simula la sensación física de presionar.</p>
   <div class="states-grid">
     <div class="state-block">
       <div class="state-block-header"><div class="state-dot" style="background:rgba(255,255,255,0.5)"></div><div class="state-name">Fondos oscuros</div></div>
@@ -1437,7 +1437,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- DISABLED -->
   <div class="subsec-eyebrow">Estado</div>
   <h2 class="subsec-title">Disabled</h2>
-  <p class="subsec-desc">Todo el componente baja a 30% de opacidad. Los tokens del estado enabled se mantienen intactos — no cambian.</p>
+  <p class="subsec-desc">Todo el componente baja a 30% de opacidad. Los tokens del estado enabled se mantienen intactos, no cambian.</p>
   <div class="states-grid">
     <div class="state-block">
       <div class="state-block-header"><div class="state-dot" style="background:rgba(255,255,255,0.2)"></div><div class="state-name">Regla global</div><span class="pill neutral" style="margin-left:auto">opacity: 30%</span></div>
@@ -1469,7 +1469,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- ERROR -->
   <div class="subsec-eyebrow">Estado</div>
   <h2 class="subsec-title">Error</h2>
-  <p class="subsec-desc">Solo cambia el borde y el label — el fondo del componente no se modifica.</p>
+  <p class="subsec-desc">Solo cambia el borde y el label, el fondo del componente no se modifica.</p>
   <div class="states-grid">
     <div class="state-block">
       <div class="state-block-header"><div class="state-dot" style="background:#ffa599"></div><div class="state-name">Tratamiento visual</div><span class="pill error" style="margin-left:auto">Feedback/error</span></div>
@@ -1537,7 +1537,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- INDETERMINATE -->
   <div class="subsec-eyebrow">Estado</div>
   <h2 class="subsec-title">Indeterminate</h2>
-  <p class="subsec-desc">Estado intermedio de selección. Solo checkboxes. Algunos — pero no todos — los elementos del grupo están seleccionados.</p>
+  <p class="subsec-desc">Estado intermedio de selección. Solo checkboxes. Algunos, pero no todos, los elementos del grupo están seleccionados.</p>
   <div class="states-grid">
     <div class="state-block">
       <div class="state-block-header"><div class="state-dot" style="background:var(--green)"></div><div class="state-name">Tratamiento visual</div><span class="pill neutral" style="margin-left:auto">Solo checkboxes</span></div>
@@ -1573,7 +1573,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="state-block">
       <div class="state-block-header"><div class="state-dot" style="background:rgba(255,255,255,0.3)"></div><div class="state-name">Tratamiento visual</div></div>
       <div class="state-block-body">
-        <p class="state-desc">Stroke <strong>Border/soft</strong> — muy sutil. Sin opacidad reducida. Cursor normal (no de edición).</p>
+        <p class="state-desc">Stroke <strong>Border/soft</strong>: muy sutil. Sin opacidad reducida. Cursor normal (no de edición).</p>
         <div class="demo-row" style="gap:16px;align-items:flex-start">
           <div><div class="demo-input default">Valor</div><div class="demo-lbl">enabled</div></div>
           <div><div class="demo-input readonly">Valor fijo</div><div class="demo-lbl">read-only</div></div>
@@ -1605,11 +1605,11 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <tr><td>Hover</td><td class="td-mono">State layer encima</td><td class="td-mono">white 10%</td><td class="td-mono">dark 8%</td><td class="td-mono">dark 8%</td></tr>
         <tr><td>Pressed</td><td class="td-mono">State layer encima</td><td class="td-mono">white 20%</td><td class="td-mono">dark 12%</td><td class="td-mono">dark 12%</td></tr>
         <tr><td>Focus</td><td class="td-mono">Ring ext. 2px · gap 2px</td><td class="td-mono">Brand/base/default</td><td class="td-mono">Brand/base/default</td><td class="td-mono">Brand/base/medium</td></tr>
-        <tr><td>Active</td><td class="td-mono">Fill + stroke de marca</td><td class="td-mono">Brand/strong + default</td><td class="td-mono">—</td><td class="td-mono">—</td></tr>
-        <tr><td>Error</td><td class="td-mono">Stroke + label color</td><td class="td-mono">Feedback/error/default</td><td class="td-mono">Feedback/error/default</td><td class="td-mono">—</td></tr>
-        <tr><td>Loading</td><td class="td-mono">Spinner + label 70%</td><td class="td-mono">Spinner junto a label</td><td class="td-mono">Spinner junto a label</td><td class="td-mono">—</td></tr>
-        <tr><td>Indeterminate</td><td class="td-mono">Dash en lugar de check</td><td class="td-mono">Brand/strong + default</td><td class="td-mono">—</td><td class="td-mono">—</td></tr>
-        <tr><td>Read-only</td><td class="td-mono">Stroke sutil · sin opacidad</td><td class="td-mono">Border/soft · 100%</td><td class="td-mono">—</td><td class="td-mono">—</td></tr>
+        <tr><td>Active</td><td class="td-mono">Fill + stroke de marca</td><td class="td-mono">Brand/strong + default</td><td class="td-mono">·</td><td class="td-mono">·</td></tr>
+        <tr><td>Error</td><td class="td-mono">Stroke + label color</td><td class="td-mono">Feedback/error/default</td><td class="td-mono">Feedback/error/default</td><td class="td-mono">·</td></tr>
+        <tr><td>Loading</td><td class="td-mono">Spinner + label 70%</td><td class="td-mono">Spinner junto a label</td><td class="td-mono">Spinner junto a label</td><td class="td-mono">·</td></tr>
+        <tr><td>Indeterminate</td><td class="td-mono">Dash en lugar de check</td><td class="td-mono">Brand/strong + default</td><td class="td-mono">·</td><td class="td-mono">·</td></tr>
+        <tr><td>Read-only</td><td class="td-mono">Stroke sutil · sin opacidad</td><td class="td-mono">Border/soft · 100%</td><td class="td-mono">·</td><td class="td-mono">·</td></tr>
         <tr><td>Disabled</td><td class="td-mono">Opacidad global</td><td class="td-mono">30% todo</td><td class="td-mono">30% todo</td><td class="td-mono">30% todo</td></tr>
       </tbody>
     </table>
@@ -1767,13 +1767,13 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <div class="card">
     <div class="card-title">Tokens y uso semántico</div>
     <div class="spec-list">
-      <div class="spec-row"><span class="spec-key">radius-default</span><span class="spec-val">0px — Tablas, bordes estructurales, elementos sin redondeo</span></div>
-      <div class="spec-row"><span class="spec-key">radius-xs</span><span class="spec-val">4px — Badges, tooltips, inputs pequeños</span></div>
-      <div class="spec-row"><span class="spec-key">radius-sm</span><span class="spec-val">8px — Cards internas, chips, dropdowns</span></div>
-      <div class="spec-row"><span class="spec-key">radius-md</span><span class="spec-val">16px — Cards principales, modales, sheets</span></div>
-      <div class="spec-row"><span class="spec-key">radius-lg</span><span class="spec-val">24px — Containers hero, pantallas fullscreen</span></div>
-      <div class="spec-row"><span class="spec-key">radius-xl</span><span class="spec-val">56px — Botones grandes, FABs</span></div>
-      <div class="spec-row"><span class="spec-key">radius-full</span><span class="spec-val">9999px — Píldoras, avatares, tags</span></div>
+      <div class="spec-row"><span class="spec-key">radius-default</span><span class="spec-val">0px · Tablas, bordes estructurales, elementos sin redondeo</span></div>
+      <div class="spec-row"><span class="spec-key">radius-xs</span><span class="spec-val">4px · Badges, tooltips, inputs pequeños</span></div>
+      <div class="spec-row"><span class="spec-key">radius-sm</span><span class="spec-val">8px · Cards internas, chips, dropdowns</span></div>
+      <div class="spec-row"><span class="spec-key">radius-md</span><span class="spec-val">16px · Cards principales, modales, sheets</span></div>
+      <div class="spec-row"><span class="spec-key">radius-lg</span><span class="spec-val">24px · Containers hero, pantallas fullscreen</span></div>
+      <div class="spec-row"><span class="spec-key">radius-xl</span><span class="spec-val">56px · Botones grandes, FABs</span></div>
+      <div class="spec-row"><span class="spec-key">radius-full</span><span class="spec-val">9999px · Píldoras, avatares, tags</span></div>
     </div>
   </div>
 </section>
@@ -1784,7 +1784,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 <section id="elevation" class="doc-section">
   <div class="sec-eyebrow">Foundation 06</div>
   <h1 class="sec-title">Elevation</h1>
-  <p class="sec-desc">4 niveles de sombra para comunicar jerarquía visual y profundidad. Los niveles superiores se usan en componentes que emergen sobre otros — no como decoración.</p>
+  <p class="sec-desc">4 niveles de sombra para comunicar jerarquía visual y profundidad. Los niveles superiores se usan en componentes que emergen sobre otros, no como decoración.</p>
 
   <div class="card">
     <div class="card-title">Niveles de elevación</div>
@@ -1792,7 +1792,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="display:flex;flex-direction:column;gap:12px">
         <div style="background:var(--card-inner);border-radius:10px;padding:20px;box-shadow:0px 2px 2px 0px rgba(0,0,0,0.16)">
           <div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:4px">elevation-z2</div>
-          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z2 — Sutil</div>
+          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z2 · Sutil</div>
           <div style="font-size:12px;color:var(--text-2);font-weight:300;line-height:1.5">0px 2px 2px rgba(0,0,0,0.16)</div>
         </div>
         <div style="font-size:12px;color:var(--text-3);padding:0 4px">Inputs, cards base, elementos que se elevan ligeramente sobre el fondo.</div>
@@ -1800,7 +1800,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="display:flex;flex-direction:column;gap:12px">
         <div style="background:var(--card-inner);border-radius:10px;padding:20px;box-shadow:0px 12px 14px 0px rgba(0,0,0,0.16)">
           <div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:4px">elevation-z3</div>
-          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z3 — Media</div>
+          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z3 · Media</div>
           <div style="font-size:12px;color:var(--text-2);font-weight:300;line-height:1.5">0px 12px 14px rgba(0,0,0,0.16)</div>
         </div>
         <div style="font-size:12px;color:var(--text-3);padding:0 4px">Dropdowns, popovers, tooltips y menús contextuales.</div>
@@ -1808,7 +1808,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="display:flex;flex-direction:column;gap:12px">
         <div style="background:var(--card-inner);border-radius:10px;padding:20px;box-shadow:0px 24px 28px 0px rgba(0,0,0,0.16)">
           <div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:4px">elevation-z4-inferior</div>
-          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z4 Inferior — Alta</div>
+          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z4 Inferior · Alta</div>
           <div style="font-size:12px;color:var(--text-2);font-weight:300;line-height:1.5">0px 24px 28px rgba(0,0,0,0.16)</div>
         </div>
         <div style="font-size:12px;color:var(--text-3);padding:0 4px">Modales, sheets inferiores y componentes de máxima jerarquía.</div>
@@ -1816,7 +1816,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="display:flex;flex-direction:column;gap:12px">
         <div style="background:var(--card-inner);border-radius:10px;padding:20px;box-shadow:0px -24px 28px 0px rgba(0,0,0,0.16)">
           <div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:4px">elevation-z4-superior</div>
-          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z4 Superior — Alta inversa</div>
+          <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:4px">Z4 Superior · Alta inversa</div>
           <div style="font-size:12px;color:var(--text-2);font-weight:300;line-height:1.5">0px -24px 28px rgba(0,0,0,0.16)</div>
         </div>
         <div style="font-size:12px;color:var(--text-3);padding:0 4px">Sheets desde la parte superior de la pantalla (top sheets).</div>
@@ -1947,7 +1947,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 <section id="overlay-general" class="doc-section">
   <div class="sec-eyebrow">Layout · Fundamentos</div>
   <h1 class="sec-title">Contenedores de Layout</h1>
-  <p class="sec-desc">Los contenedores de layout en Orbix son capas estructurales que definen el contexto visual y de interacción de una pantalla. No son componentes de UI convencionales — son el marco que envuelve el contenido, gestiona la jerarquía visual y controla qué elementos son interactuables en cada momento.</p>
+  <p class="sec-desc">Los contenedores de layout en Orbix son capas estructurales que definen el contexto visual y de interacción de una pantalla. No son componentes de UI convencionales: son el marco que envuelve el contenido, gestiona la jerarquía visual y controla qué elementos son interactuables en cada momento.</p>
 
   <div class="card">
     <div class="card-title">¿Qué es un contenedor de layout?</div>
@@ -1978,7 +1978,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <div style="width:6px;height:6px;border-radius:50%;background:var(--green);flex-shrink:0;margin-top:5px"></div>
         <div>
           <div style="font-size:13px;font-weight:600;color:var(--text-1);margin-bottom:3px">Necesitas mostrar contenido flotante</div>
-          <div style="font-size:13px;color:var(--text-2);font-weight:300;line-height:1.6">Modales, sheets, diálogos de confirmación — cualquier contenido que emerge sobre la pantalla actual sin reemplazarla.</div>
+          <div style="font-size:13px;color:var(--text-2);font-weight:300;line-height:1.6">Modales, sheets, diálogos de confirmación: cualquier contenido que emerge sobre la pantalla actual sin reemplazarla.</div>
         </div>
       </div>
       <div style="display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:flex-start">
@@ -2006,14 +2006,14 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <div style="font-family:var(--mono);font-size:11px;color:var(--accent);min-width:36px">Z+2</div>
         <div style="flex:1">
           <div style="font-size:13px;font-weight:600;color:var(--text-1)">Contenido del Slot</div>
-          <div style="font-size:12px;color:var(--text-2);font-weight:300">Modal, dialog, sheet — componente activo</div>
+          <div style="font-size:12px;color:var(--text-2);font-weight:300">Modal, dialog, sheet · componente activo</div>
         </div>
       </div>
       <div style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,0.04);border:1px solid var(--line-md);border-radius:var(--radius-sm);padding:12px 16px">
         <div style="font-family:var(--mono);font-size:11px;color:var(--text-2);min-width:36px">Z+1</div>
         <div style="flex:1">
           <div style="font-size:13px;font-weight:600;color:var(--text-1)">Contenedor de Layout</div>
-          <div style="font-size:12px;color:var(--text-2);font-weight:300">Container/Overlay — capa semitransparente</div>
+          <div style="font-size:12px;color:var(--text-2);font-weight:300">Container/Overlay · capa semitransparente</div>
         </div>
       </div>
       <div style="display:flex;align-items:center;gap:12px;background:var(--card-inner);border-radius:var(--radius-sm);padding:12px 16px;opacity:.5">
@@ -2055,7 +2055,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="comp-hero-left">
       <div class="comp-label">Componente · Layout</div>
       <h1 class="comp-hero-title">Overlay</h1>
-      <p class="comp-hero-desc">Bloquea el fondo y enfoca la atención en lo que importa. El fill oscuro más el blur crean esa sensación de que el contexto sigue ahí — pero que ahora no es el momento.</p>
+      <p class="comp-hero-desc">Cubre la pantalla y bloquea el fondo para enfocar la atención en el contenido flotante. El fill oscuro y el blur mantienen visible el contexto sin que compita con el modal.</p>
       <div class="comp-hero-meta">
         <span class="comp-hero-meta-item">Versión <span>v1.0.0</span></span>
         <span class="comp-hero-meta-item">Tipo <span>Token</span></span>
@@ -2169,7 +2169,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
             <div class="annot-name-row">
               <span class="annot-name">Overlay</span>
             </div>
-            <div class="annot-desc">La capa que lo cubre todo. Usa <code>Opacity/900/medium</code> + <code>blur(2px)</code> — lo justo para que el fondo se sienta presente sin competir con el modal.</div>
+            <div class="annot-desc">La capa que cubre toda la pantalla. Usa <code>Opacity/900/medium</code> y <code>blur(2px)</code> para oscurecer el fondo sin ocultarlo.</div>
           </div>
         </div>
         <div class="annot-item">
@@ -2179,7 +2179,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
               <span class="annot-name">Slot</span>
               <span class="annot-badge-inst">&#9670; instancia</span>
             </div>
-            <div class="annot-desc">Donde vive el componente flotante. En la práctica, slot e instancia son el mismo nodo — uno reemplaza al otro. La posición cambia según el tipo: centrado para modales, pegado abajo para bottom sheets.</div>
+            <div class="annot-desc">Contiene el componente flotante. El slot y la instancia son el mismo nodo: uno reemplaza al otro. La posición cambia según el tipo: centrado para modales, abajo para bottom sheets.</div>
           </div>
         </div>
         <div class="annot-item">
@@ -2189,7 +2189,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
               <span class="annot-name">Zona de cierre</span>
               <span class="annot-badge-opt">opcional</span>
             </div>
-            <div class="annot-desc">El área expuesta alrededor del modal. Tocarla cierra el overlay. En confirmaciones importantes conviene desactivarla — el usuario tiene que elegir, no escapar.</div>
+            <div class="annot-desc">El área visible alrededor del modal. Tocarla cierra el overlay. Desactívala en confirmaciones importantes: el usuario debe elegir, no escapar.</div>
           </div>
         </div>
       </div>
@@ -2200,11 +2200,11 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- DEFINICIÓN -->
   <div class="grid2" style="margin-bottom:12px">
     <div class="info-def">
-      <div class="info-q">¿Qué es?</div>
-      <p class="info-def-body">El escenario donde aparece un modal. Cubre la pantalla, oscurece el fondo lo justo y bloquea todo lo que está detrás. El usuario sabe dónde estaba — solo que ahora hay algo más urgente.</p>
+      <div class="info-q">Definición</div>
+      <p class="info-def-body">La capa sobre la que aparece un modal. Cubre la pantalla, oscurece el fondo y bloquea todo lo que está detrás.</p>
     </div>
     <div class="info-def">
-      <div class="info-q">¿Cuándo usarlo?</div>
+      <div class="info-q">Cuándo usarlo</div>
       <ul class="info-def-list">
         <li>El usuario tiene que decidir algo antes de seguir</li>
         <li>La acción es irreversible y necesita confirmación</li>
@@ -2294,7 +2294,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 
     <div class="callout info" style="margin-top:14px">
       <div class="ci">→</div>
-      <div><code>Opacity/900/medium</code> + <code>blur(2px)</code> — el fill oscurece sin tapar, el blur difumina sin esconder. El usuario sabe dónde estaba; solo que ahora no puede tocar eso.</div>
+      <div><code>Opacity/900/medium</code> y <code>blur(2px)</code>: el fill oscurece sin tapar y el blur difumina sin ocultar. El fondo queda visible pero fuera de alcance.</div>
     </div>
   </div>
 
@@ -2337,7 +2337,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       </div>
       <div class="behav-content">
         <div class="behav-title">1. Apertura</div>
-        <div class="behav-body">Aparece encima de lo que el usuario estaba viendo, sin cambiar de pantalla. El fondo sigue ahí — borroso, bloqueado — para que nadie pierda el hilo de dónde está.</div>
+        <div class="behav-body">Aparece encima de la pantalla activa, sin cambiar de ruta. El fondo queda borroso y bloqueado para no perder el contexto.</div>
         <ul class="behav-list">
           <li>Sin cambio de ruta ni navegación</li>
           <li>El fondo queda visible pero desenfocado</li>
@@ -2370,7 +2370,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       </div>
       <div class="behav-content">
         <div class="behav-title">2. Cierre</div>
-        <div class="behav-body">El overlay desaparece cuando la acción termina — ya sea que el usuario completó, canceló o escapó. Hay tres formas de cerrarlo:</div>
+        <div class="behav-body">El overlay desaparece cuando la acción termina, sea por completarla, cancelarla o salir. Hay tres formas de cerrarlo:</div>
         <ul class="behav-list">
           <li>La <strong style="color:var(--text-1)">X</strong> del modal</li>
           <li>El botón de acción principal</li>
@@ -2403,7 +2403,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       </div>
       <div class="behav-content">
         <div class="behav-title">3. Bloqueo</div>
-        <div class="behav-body">Todo lo que está detrás queda bloqueado — sin excepciones. El foco de teclado queda atrapado dentro del modal hasta que se cierre. Sin esto, el overlay pierde su sentido.</div>
+        <div class="behav-body">Todo lo que está detrás queda bloqueado. El foco de teclado se mantiene dentro del modal hasta cerrarlo. Sin esto, el overlay pierde su sentido.</div>
       </div>
     </div>
   </div>
@@ -2417,10 +2417,10 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <div class="do-card-body">
           <ul class="info-def-list">
             <li>Solo va con Modal, Drawer o Bottom Sheet en el slot</li>
-            <li>Un overlay a la vez — nunca apilados</li>
+            <li>Un overlay a la vez, nunca apilados</li>
             <li>Solo aparece cuando el usuario hace algo para activarlo</li>
             <li>Los tokens <code>Opacity/900/medium</code> y <code>blur(2px)</code> no se tocan</li>
-            <li>Siempre hay una forma clara de cerrar — X, botón o tap</li>
+            <li>Siempre hay una forma clara de cerrar: X, botón o tap</li>
           </ul>
         </div>
       </div>
@@ -2429,10 +2429,10 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <div class="do-card-body">
           <ul style="list-style:none;display:flex;flex-direction:column;gap:8px">
             <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Apilar overlays. Rompe el foco y complica la navegación de vuelta.</li>
-            <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Cambiar opacidad, color o blur. Están calibrados — modificarlos rompe el efecto.</li>
+            <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Cambiar opacidad, color o blur. Están calibrados, y modificarlos rompe el efecto.</li>
             <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Usarlo para mensajes informativos. Si no requiere acción, no necesita overlay.</li>
             <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Poner contenido libre en el slot. Solo acepta instancias de componentes.</li>
-            <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Activarlo sin acción del usuario. El overlay interrumpe — usarlo así se siente como un error.</li>
+            <li style="display:flex;gap:8px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.55"><span style="color:#e06e6e;flex-shrink:0;font-size:11px;margin-top:1px">✕</span>Activarlo sin acción del usuario. El overlay interrumpe, y usarlo así se siente como un error.</li>
           </ul>
         </div>
       </div>
@@ -2448,7 +2448,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div class="spec-row"><span class="spec-key">Focus al abrir</span><span class="spec-val">Va al primer elemento interactivo del modal</span></div>
       <div class="spec-row"><span class="spec-key">Focus al cerrar</span><span class="spec-val">Vuelve al elemento que activó el overlay</span></div>
       <div class="spec-row"><span class="spec-key">Escape</span><span class="spec-val">Cierra el overlay. Equivale a tocar fuera del modal.</span></div>
-      <div class="spec-row"><span class="spec-key">Contraste</span><span class="spec-val">El contenido del modal cumple WCAG 2.1 AA — mínimo 4.5:1</span></div>
+      <div class="spec-row"><span class="spec-key">Contraste</span><span class="spec-val">El contenido del modal cumple WCAG 2.1 AA, mínimo 4.5:1</span></div>
     </div>
   </div>
 
@@ -2487,7 +2487,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="comp-hero-left">
       <div class="comp-label">Componente · Layout</div>
       <h1 class="comp-hero-title">Interactive</h1>
-      <p class="comp-hero-desc">Una superficie que se puede tocar. Convierte un contenedor en algo accionable: responde al hover, al press y al foco, y aloja cualquier contenido en su slot. La base de tiles, accesos y celdas seleccionables.</p>
+      <p class="comp-hero-desc">Un contenedor accionable. Responde al hover, al press y al foco, y aloja cualquier contenido en su slot. Es la base de tiles, accesos y celdas seleccionables.</p>
       <div class="comp-hero-meta">
         <span class="comp-hero-meta-item">Versión <span>v1.0.0</span></span>
         <span class="comp-hero-meta-item">Tipo <span>Token</span></span>
@@ -2557,14 +2557,14 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
           <div class="annot-marker">2</div>
           <div class="annot-content-wrap">
             <div class="annot-name-row"><span class="annot-name">Slot</span><span class="annot-badge-inst">&#9670; instancia</span></div>
-            <div class="annot-desc">Donde vive el contenido: un ícono, un texto, una imagen o cualquier instancia. El contenedor no impone qué va dentro, solo lo hace accionable.</div>
+            <div class="annot-desc">Contiene el contenido: ícono, texto, imagen o instancia. El contenedor no define qué va dentro, solo lo hace accionable.</div>
           </div>
         </div>
         <div class="annot-item">
           <div class="annot-marker">3</div>
           <div class="annot-content-wrap">
             <div class="annot-name-row"><span class="annot-name">State layer</span></div>
-            <div class="annot-desc">Una capa de blanco que se enciende en hover (20%) y pressed (10%). Comunica que algo está pasando sin cambiar el contenido.</div>
+            <div class="annot-desc">Capa de blanco que aparece en hover (20%) y pressed (10%). Comunica la interacción sin cambiar el contenido.</div>
           </div>
         </div>
         <div class="annot-item">
@@ -2582,11 +2582,11 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- DEFINICIÓN -->
   <div class="grid2" style="margin-bottom:12px">
     <div class="info-def">
-      <div class="info-q">¿Qué es?</div>
-      <p class="info-def-body">Un contenedor que reacciona al usuario. Toma una superficie cualquiera y le da estados de interacción (hover, pressed, focus, disabled) más un slot para el contenido. Es el ladrillo de todo lo que se toca y no es un botón.</p>
+      <div class="info-q">Definición</div>
+      <p class="info-def-body">Un contenedor con estados de interacción. Toma una superficie y le suma hover, pressed, focus y disabled, más un slot para el contenido. Es la base de todo lo accionable que no es un botón.</p>
     </div>
     <div class="info-def">
-      <div class="info-q">¿Cuándo usarlo?</div>
+      <div class="info-q">Cuándo usarlo</div>
       <ul class="info-def-list">
         <li>Tiles o accesos rápidos en una grilla</li>
         <li>Celdas o tarjetas que llevan a otra pantalla</li>
@@ -2645,7 +2645,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     </div>
     <div class="callout accent" style="margin-top:12px">
       <div class="ci">→</div>
-      <div><strong>fill = no</strong> deja la superficie transparente: solo se ven el state layer y el focus ring. Útil cuando el contenedor vive sobre un fondo que ya aporta el color.</div>
+      <div><strong>fill = no</strong> deja la superficie transparente: solo se ven el state layer y el focus ring. Úsalo cuando el fondo ya aporta el color.</div>
     </div>
   </div>
 
@@ -2703,7 +2703,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
 
     <div class="callout info" style="margin-top:14px">
       <div class="ci">→</div>
-      <div>El fill cambia con el <code>layer</code>: un contenedor sobre el fondo base usa <strong>layer-2</strong>; uno que ya vive sobre una superficie elevada usa <strong>layer-3</strong>. Así la jerarquía de profundidad se mantiene legible.</div>
+      <div>El fill cambia con el <code>layer</code>: usa <strong>layer-2</strong> sobre el fondo base y <strong>layer-3</strong> sobre una superficie elevada. Así la profundidad se mantiene legible.</div>
     </div>
   </div>
 
@@ -2836,7 +2836,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
     <div class="comp-hero-left">
       <div class="comp-label">Componente · Layout</div>
       <h1 class="comp-hero-title">Static</h1>
-      <p class="comp-hero-desc">Una superficie estructural sin interacción. Define un nivel de profundidad, aplica fill, radius y padding consistentes, y aloja cualquier contenido en su slot. Es la base sobre la que se apoya todo lo demás.</p>
+      <p class="comp-hero-desc">Un contenedor de superficie sin interacción. Define un nivel de profundidad y aplica fill, radius y padding consistentes, con un slot para el contenido. Es la base estructural del layout.</p>
       <div class="comp-hero-meta">
         <span class="comp-hero-meta-item">Versión <span>v1.0.0</span></span>
         <span class="comp-hero-meta-item">Tipo <span>Token</span></span>
@@ -2907,11 +2907,11 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   <!-- DEFINICIÓN -->
   <div class="grid2" style="margin-bottom:12px">
     <div class="info-def">
-      <div class="info-q">¿Qué es?</div>
-      <p class="info-def-body">Un contenedor de superficie sin estados. Toma un nivel de profundidad (<code>layer</code>) y le da fill, radius y padding consistentes más un slot para el contenido. Es el ladrillo estructural para agrupar y dar fondo, sin que nada responda al toque.</p>
+      <div class="info-q">Definición</div>
+      <p class="info-def-body">Un contenedor de superficie sin estados. Toma un nivel de profundidad (<code>layer</code>) y le da fill, radius y padding consistentes, más un slot para el contenido. Sirve para agrupar y dar fondo, sin responder al toque.</p>
     </div>
     <div class="info-def">
-      <div class="info-q">¿Cuándo usarlo?</div>
+      <div class="info-q">Cuándo usarlo</div>
       <ul class="info-def-list">
         <li>Agrupar contenido dentro de tarjetas o paneles</li>
         <li>Crear jerarquía de profundidad anidando layers</li>
@@ -3171,7 +3171,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       </thead>
       <tbody>
         <tr>
-          <td>XS</td><td class="td-mono">16 × 16px</td><td class="td-mono">—</td><td class="td-mono">— (sin label)</td>
+          <td>XS</td><td class="td-mono">16 × 16px</td><td class="td-mono">·</td><td class="td-mono">(sin label)</td>
           <td><svg class="spin" width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="rgba(255,255,255,0.07)" stroke-width="2"/><path d="M8 2 A6 6 0 0 1 14 8" stroke="#03ff94" stroke-width="2" stroke-linecap="round"/></svg></td>
         </tr>
         <tr>
@@ -3380,13 +3380,13 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <div class="spec-row"><span class="spec-key">Color</span><span class="spec-val"><span class="token-pill brand">Brand/base/default</span></span></div>
       </div>
       <div class="spec-block">
-        <div class="spec-block-label">Radio check — Unselected</div>
+        <div class="spec-block-label">Radio check · Unselected</div>
         <div class="spec-row"><span class="spec-key">Tamaño</span><span class="spec-val">20 × 20px</span></div>
-        <div class="spec-row"><span class="spec-key">Fill</span><span class="spec-val">—</span></div>
+        <div class="spec-row"><span class="spec-key">Fill</span><span class="spec-val">·</span></div>
         <div class="spec-row"><span class="spec-key">Stroke</span><span class="spec-val"><span class="token-pill">Border/strong · 1px</span></span></div>
       </div>
       <div class="spec-block">
-        <div class="spec-block-label">Radio check — Selected</div>
+        <div class="spec-block-label">Radio check · Selected</div>
         <div class="spec-row"><span class="spec-key">Tamaño</span><span class="spec-val">20 × 20px</span></div>
         <div class="spec-row"><span class="spec-key">Fill enabled</span><span class="spec-val"><span class="token-pill brand">Brand/base/default</span></span></div>
         <div class="spec-row"><span class="spec-key">Fill hover/pressed</span><span class="spec-val"><span class="token-pill brand">Brand/base/medium</span></span></div>
@@ -3503,7 +3503,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="padding:14px;display:flex;flex-direction:column;gap:8px">
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span><strong style="color:var(--text-1)">Mínimo 2, máximo 7 opciones</strong> por grupo. Con una sola opción, usar toggle o checkbox.</span></div>
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span><strong style="color:var(--text-1)">Solo una opción puede estar seleccionada</strong> por grupo. Seleccionar una deselecciona automáticamente la anterior.</span></div>
-        <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span><strong style="color:var(--text-1)">No se puede anular la selección</strong> una vez hecha — solo cambiarla.</span></div>
+        <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span><strong style="color:var(--text-1)">No se puede anular la selección</strong> una vez hecha, solo cambiarla.</span></div>
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span>En flujos de conversión, <strong style="color:var(--text-1)">acompañar con un CTA</strong> que valide la elección antes de continuar.</span></div>
       </div>
     </div>
@@ -3709,7 +3709,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
       <div style="padding:14px;display:flex;flex-direction:column;gap:8px">
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span><strong style="color:var(--text-1)">Siempre exactamente un Tab item seleccionado</strong>.</span></div>
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span>Solo orientación <strong style="color:var(--text-1)">horizontal</strong>. No existe variante vertical.</span></div>
-        <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span>Ancho <strong style="color:var(--text-1)">Full</strong> — siempre ocupa el contenedor, ítems distribuidos equitativamente.</span></div>
+        <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span>Ancho <strong style="color:var(--text-1)">Full</strong>: siempre ocupa el contenedor, ítems distribuidos equitativamente.</span></div>
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span>Máximo <strong style="color:var(--text-1)">2 palabras</strong> por tab. Evitar más de 5 ítems antes de considerar scroll horizontal.</span></div>
         <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0;margin-top:2px">→</span><span><strong style="color:var(--text-1)">Nunca más de un Tab Group</strong> en la misma pantalla.</span></div>
       </div>
@@ -3726,7 +3726,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
         <div style="padding:14px 16px;display:flex;flex-direction:column;gap:6px">
           <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0">→</span><span>Todos los ítems con <strong style="color:var(--text-1)">el mismo ancho</strong>, distribuido equitativamente.</span></div>
           <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0">→</span><span>Al seleccionar un ítem, el contenido aparece <strong style="color:var(--text-1)">de forma inmediata</strong>, sin cargar pantalla nueva.</span></div>
-          <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0">→</span><span>Las pestañas inactivas <strong style="color:var(--text-1)">ocultan su contenido</strong> — no lo eliminan.</span></div>
+          <div style="display:flex;gap:10px;font-size:13px;color:var(--text-2);font-weight:300;line-height:1.5"><span style="color:var(--green);flex-shrink:0">→</span><span>Las pestañas inactivas <strong style="color:var(--text-1)">ocultan su contenido</strong>: no lo eliminan.</span></div>
         </div>
       </div>
       <div style="background:var(--card-inner);border-radius:var(--radius-sm);overflow:hidden">
@@ -3743,7 +3743,7 @@ code{font-family:var(--mono);font-size:10px;background:rgba(255,255,255,0.06);pa
   </div>
 
   <div class="card">
-    <div class="card-title">Caso especial — Home / Subhome</div>
+    <div class="card-title">Caso especial · Home / Subhome</div>
     <div style="display:flex;gap:20px;flex-wrap:wrap">
       <div style="flex:1;min-width:200px">
         <div style="font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3);margin-bottom:10px">Nivel 1 · Home</div>
